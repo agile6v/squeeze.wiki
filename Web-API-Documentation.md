@@ -1,16 +1,20 @@
+# Introduction
+
+# API
 <a name='top'></a>
 
 * [/api/create](#/api/create)    
-* [/api/delete](#serveraddiso)
-* [/api/search](#serveraddiso)
-* [/api/list](#serveraddiso)
-* [/api/start](#serveraddiso)
-* [/api/stop](#serveraddiso)
+* [/api/delete](#/api/delete)
+* [/api/search](#/api/search)
+* [/api/list](#/api/list)
+* [/api/start](#/api/start)
+* [/api/stop](#/api/stop)
 
 <a name='/api/create'></a>
-# /api/create
-URL: `http://squeeze.domain/api/create`     
-Method: `POST`
+## /api/create
+URL: `http://apiserver/api/create`     
+Method: `POST`    
+Description:     
 
 ### Request
 ```
@@ -55,3 +59,79 @@ Method: `POST`
 ]
 ```
 [Back to TOC](#top)
+
+<a name='/api/delete'></a>
+## /api/delete
+URL: `http://apiserver/api/delete`     
+Method: `POST`    
+Description:     
+
+### Request
+```
+```
+
+### Response
+```
+```
+[Back to TOC](#top)
+
+<a name='/api/search'></a>
+## /api/search
+URL: `http://apiserver/api/search`     
+Method: `POST`    
+Description:     
+
+### Request
+```
+```
+
+### Response
+```
+```
+[Back to TOC](#top)
+
+<a name='/api/list'></a>
+## /api/list
+URL: `http://apiserver/api/list`     
+Method: `POST`    
+Description:     
+
+### Request
+```
+```
+
+### Response
+```
+```
+[Back to TOC](#top)
+
+<a name='/api/start'></a>
+## /api/start
+URL: `http://apiserver/api/start`     
+Method: `POST`    
+Description:     
+
+### Request
+```
+```
+
+### Response
+```
+```
+[Back to TOC](#top)
+
+<a name='/api/stop'></a>
+## /api/stop
+URL: `http://apiserver/api/stop`     
+Method: `POST`    
+Description:     
+
+### Request
+```
+```
+
+### Response
+```
+```
+[Back to TOC](#top)
+
