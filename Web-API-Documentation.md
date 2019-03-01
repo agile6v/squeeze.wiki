@@ -123,7 +123,7 @@ Description:
 
 ### Request
 ```
-NONE
+N/A
 ```
 
 ### Response
