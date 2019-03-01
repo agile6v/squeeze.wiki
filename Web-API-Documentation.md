@@ -37,9 +37,23 @@ Description:
 ```
 
 ### Response
+
+**Success**
+```
+{
+    "data":null,
+    "error":""
+}
+```
+**Failure**
 ```
 
+{
+    "data":null,
+    "error":"error message"
+}
 ```
+
 [Back to TOC](#top)
 
 <a name='/api/delete'></a>
@@ -75,11 +89,12 @@ Description:
 <a name='/api/list'></a>
 ## /api/list
 URL: `http://apiserver/api/list`     
-Method: `POST`    
+Method: `GET`    
 Description:     
 
 ### Request
 ```
+NONE
 ```
 
 ### Response
