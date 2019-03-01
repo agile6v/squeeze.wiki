@@ -64,11 +64,26 @@ Description:
 
 ### Request
 ```
+{"ID": 10}
 ```
 
 ### Response
+**Success**
 ```
+{
+    "data":null,
+    "error":""
+}
 ```
+**Failure**
+```
+
+{
+    "data":null,
+    "error":"error message"
+}
+```
+
 [Back to TOC](#top)
 
 <a name='/api/search'></a>
@@ -79,10 +94,24 @@ Description:
 
 ### Request
 ```
+{"ID": 10}
 ```
 
 ### Response
+**Success**
 ```
+{
+    "data":null,
+    "error":""
+}
+```
+**Failure**
+```
+
+{
+    "data":null,
+    "error":"error message"
+}
 ```
 [Back to TOC](#top)
 
@@ -133,10 +162,24 @@ Description:
 
 ### Request
 ```
+{"ID": 10}
 ```
 
 ### Response
+**Success**
 ```
+{
+    "data":null,
+    "error":""
+}
+```
+**Failure**
+```
+
+{
+    "data":null,
+    "error":"error message"
+}
 ```
 [Back to TOC](#top)
 
@@ -148,10 +191,24 @@ Description:
 
 ### Request
 ```
+{"ID": 10}
 ```
 
 ### Response
+**Success**
 ```
+{
+    "data":null,
+    "error":""
+}
+```
+**Failure**
+```
+
+{
+    "data":null,
+    "error":"error message"
+}
 ```
 [Back to TOC](#top)
 
