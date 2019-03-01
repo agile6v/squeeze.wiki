@@ -1,4 +1,5 @@
 # Introduction
+<img src="https://github.com/agile6v/squeeze/blob/master/squeeze.jpg" width="60%" height="50%">
 
 # API
 <a name='top'></a>
